@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,012 · **Forks**: 226 · **Open issues**: 246 · **Contributors**: 45
+- **Stars**: 5,012 · **Forks**: 227 · **Open issues**: 246 · **Contributors**: 45
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 2 | 8 | 0 | 0 | 2 |
-| last60d | 2026-09-29 | 0 | 3 | 13 | 1 | 0 | 3 |
-| 90d | 2026-08-30 | 0 | 3 | 13 | 1 | 1 | 6 |
-| last180d | 2026-06-01 | 0 | 5 | 22 | 1 | 5 | 6 |
-| 360d | 2025-12-03 | 2 | 7 | 25 | 4 | 7 | 16 |
-| last720d | 2024-12-08 | 3 | 11 | 30 | 11 | 18 | 26 |
+| 30d | 2026-10-30 | 0 | 2 | 8 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 0 | 3 | 13 | 1 | 0 | 0 |
+| 90d | 2026-08-31 | 0 | 3 | 13 | 1 | 1 | 0 |
+| last180d | 2026-06-02 | 0 | 5 | 22 | 1 | 5 | 0 |
+| 360d | 2025-12-04 | 2 | 7 | 25 | 4 | 7 | 0 |
+| last720d | 2024-12-09 | 2 | 11 | 30 | 11 | 18 | 24 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for vulture lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:50:00Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:12:34Z._
