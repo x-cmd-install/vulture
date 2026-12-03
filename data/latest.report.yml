@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.16"
   latestRelease: "v2.16"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T18:26:08Z
+  collectedAt: 2026-12-03T00:18:28Z
 timeline:
   created: 2017-03-06
   lastCommit: 2026-11-28
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-03-25
   lastPrerelease: 
 popularity:
-  star: 5018
+  star: 5022
   watcher: 24
   fork: 228
   release: 22
@@ -28,23 +28,23 @@ language:
 totalBytes: 127210
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-03
     release: 0
-    mergedPR: 2
+    mergedPR: 1
     openPR: 10
     closedIssue: 0
     openIssue: 0
     commit: 1
   last60d:
-    since: 2026-10-02
+    since: 2026-10-04
     release: 0
     mergedPR: 3
-    openPR: 15
+    openPR: 13
     closedIssue: 1
     openIssue: 0
     commit: 3
   last90d:
-    since: 2026-09-02
+    since: 2026-09-04
     release: 0
     mergedPR: 3
     openPR: 15
@@ -52,7 +52,7 @@ recent:
     openIssue: 1
     commit: 6
   last180d:
-    since: 2026-06-04
+    since: 2026-06-06
     release: 0
     mergedPR: 5
     openPR: 24
@@ -60,7 +60,7 @@ recent:
     openIssue: 5
     commit: 6
   last360d:
-    since: 2025-12-06
+    since: 2025-12-08
     release: 2
     mergedPR: 7
     openPR: 27
@@ -68,13 +68,13 @@ recent:
     openIssue: 7
     commit: 16
   last720d:
-    since: 2024-12-11
+    since: 2024-12-13
     release: 2
     mergedPR: 11
     openPR: 32
     closedIssue: 11
     openIssue: 18
-    commit: 24
+    commit: 22
 total:
   release: 22
   mergedPR: 145
@@ -84,7 +84,7 @@ total:
   commit: 797
 ---
 path: /home/runner/.x-repo/github.com/jendrikseipp/vulture
-collectedAt: 2026-12-01T18:26:09Z
+collectedAt: 2026-12-03T00:18:30Z
 loc:
   Python:
     code: 4755
