@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,031 · **Forks**: 228 · **Open issues**: 246 · **Contributors**: 45
+- **Stars**: 5,035 · **Forks**: 229 · **Open issues**: 246 · **Contributors**: 45
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 145 · **Open PRs**: 38 · **Closed issues**: 197 · **Open issues**: 49 · **Commits**: 797
+- **Releases**: 22 · **Merged PRs**: 145 · **Open PRs**: 39 · **Closed issues**: 197 · **Open issues**: 49 · **Commits**: 797
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 1 | 10 | 0 | 0 | 1 |
-| last60d | 2026-10-06 | 0 | 3 | 14 | 1 | 0 | 3 |
-| 90d | 2026-09-06 | 0 | 3 | 16 | 1 | 1 | 6 |
-| last180d | 2026-06-08 | 0 | 5 | 25 | 1 | 5 | 6 |
-| 360d | 2025-12-10 | 2 | 7 | 28 | 4 | 7 | 16 |
-| last720d | 2024-12-15 | 2 | 11 | 32 | 11 | 18 | 22 |
+| 30d | 2026-11-06 | 0 | 1 | 11 | 0 | 0 | 1 |
+| last60d | 2026-10-07 | 0 | 3 | 14 | 1 | 0 | 3 |
+| 90d | 2026-09-07 | 0 | 3 | 17 | 1 | 1 | 6 |
+| last180d | 2026-06-09 | 0 | 5 | 26 | 1 | 5 | 6 |
+| 360d | 2025-12-11 | 2 | 7 | 29 | 4 | 7 | 16 |
+| last720d | 2024-12-16 | 2 | 11 | 33 | 11 | 18 | 22 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for vulture lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:20:31Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:58:17Z._
