@@ -1,60 +1,3 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: vulture
-  binnames:
-    - vulture
-  visiblename: vulture
-  version: "2.16"
-  origversion: 2.16-1
-  status: newest
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-  categories:
-    - devel
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: vulture
-  binnames:
-    - vulture
-  visiblename: vulture
-  version: "2.7"
-  origversion: 2.7-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-    - morph@debian.org
-  categories:
-    - devel
-- repo: raspbian_stable
-  subrepo: main
-  srcname: vulture
-  binnames:
-    - vulture
-  visiblename: vulture
-  version: "2.14"
-  origversion: 2.14-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-  categories:
-    - devel
-- repo: raspbian_testing
-  subrepo: main
-  srcname: vulture
-  binnames:
-    - vulture
-  visiblename: vulture
-  version: "2.16"
-  origversion: 2.16-1
-  status: newest
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-  categories:
-    - devel
 - repo: arch
   subrepo: extra
   srcname: vulture
@@ -117,7 +60,7 @@
     - vulture
   visiblename: vulture
   version: "2.16"
-  origversion: 2.16-1
+  origversion: 2.16-2
   status: newest
   maintainers:
     - team+python@tracker.debian.org
@@ -131,7 +74,7 @@
     - vulture
   visiblename: vulture
   version: "2.16"
-  origversion: 2.16-1
+  origversion: 2.16-2
   status: newest
   maintainers:
     - team+python@tracker.debian.org
@@ -167,6 +110,20 @@
     - morph@debian.org
   categories:
     - devel
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: vulture
+  binnames:
+    - vulture
+  visiblename: vulture
+  version: "2.16"
+  origversion: 2.16-2
+  status: newest
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - devel
 - repo: gentoo_ovl_pentoo
   srcname: net-wireless/vulture
   visiblename: net-wireless/vulture
@@ -198,7 +155,7 @@
     - vulture
   visiblename: vulture
   version: "2.16"
-  origversion: 2.16-1
+  origversion: 2.16-2
   status: newest
   maintainers:
     - team+python@tracker.debian.org
@@ -263,7 +220,7 @@
     - vulture-unnethack
   visiblename: vulture
   version: 2.3.67
-  origversion: 2.3.67-6.118
+  origversion: 2.3.67-6.141
   status: outdated
   summary: Isometric graphical interface for NetHack, Slash'EM and UnNetHack
   licenses:
@@ -281,42 +238,13 @@
     - vulture-unnethack
   visiblename: vulture
   version: 2.3.67
-  origversion: 2.3.67-6.122
+  origversion: 2.3.67-6.144
   status: outdated
   summary: Isometric graphical interface for NetHack, Slash'EM and UnNetHack
   licenses:
     - NGPL
   categories:
     - Amusements/Games/RPG
-- repo: opensuse_games_tumbleweed
-  srcname: vulture
-  binnames:
-    - vulture-debuginfo
-    - vulture-debugsource
-    - vulture-data
-    - vulture-nethack
-    - vulture-slashem
-    - vulture-unnethack
-  visiblename: vulture
-  version: 2.3.67
-  origversion: 2.3.67-6.123
-  status: outdated
-  summary: Isometric graphical interface for NetHack, Slash'EM and UnNetHack
-  licenses:
-    - NGPL
-  categories:
-    - Amusements/Games/RPG
-- repo: parabola
-  subrepo: extra
-  srcname: vulture
-  binname: vulture
-  visiblename: vulture
-  version: "2.16"
-  origversion: 2.16-1
-  status: newest
-  summary: Finds dead code in Python projects
-  licenses:
-    - MIT
 - repo: pardus_21
   subrepo: main
   srcname: vulture
@@ -360,20 +288,6 @@
     - czchen@debian.org
   categories:
     - devel
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: vulture
-  binnames:
-    - vulture
-  visiblename: vulture
-  version: "0.21"
-  origversion: 0.21-1.1
-  status: outdated
-  maintainers:
-    - python-apps-team@lists.alioth.debian.org
-    - czchen@debian.org
-  categories:
-    - devel
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: vulture
@@ -398,6 +312,49 @@
   version: "2.14"
   origversion: 2.14-1
   status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - devel
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: vulture
+  binnames:
+    - vulture
+  visiblename: vulture
+  version: "2.7"
+  origversion: 2.7-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+    - morph@debian.org
+  categories:
+    - devel
+- repo: raspbian_stable
+  subrepo: main
+  srcname: vulture
+  binnames:
+    - vulture
+  visiblename: vulture
+  version: "2.14"
+  origversion: 2.14-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - devel
+- repo: raspbian_testing
+  subrepo: main
+  srcname: vulture
+  binnames:
+    - vulture
+  visiblename: vulture
+  version: "2.16"
+  origversion: 2.16-2
+  status: newest
   maintainers:
     - team+python@tracker.debian.org
     - czchen@debian.org
@@ -538,6 +495,20 @@
   visiblename: vulture
   version: "2.16"
   origversion: 2.16-1
+  status: newest
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: vulture
+  binnames:
+    - vulture
+  visiblename: vulture
+  version: "2.16"
+  origversion: 2.16-2
   status: newest
   maintainers:
     - team+python@tracker.debian.org
