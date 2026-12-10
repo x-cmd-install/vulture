@@ -14,11 +14,11 @@ x install vulture
 
 ## Code insight
 
-Total: **4,907** lines of code across **48** files in the top 5 languages.
+Total: **4,920** lines of code across **48** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 4,752 | 61 | 875 | 43 |
+| Python | 4,765 | 61 | 877 | 43 |
 | Toml | 101 | 19 | 23 | 2 |
 | Sh | 25 | 6 | 11 | 1 |
 | Ini | 23 | 2 | 3 | 1 |
@@ -42,40 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.16` (2026-03-25)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-10
 
 ## Popularity
 
-- **Stars**: 5,041 · **Forks**: 231 · **Open issues**: 246 · **Contributors**: 46
+- **Stars**: 5,044 · **Forks**: 231 · **Open issues**: 246 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 146 · **Open PRs**: 39 · **Closed issues**: 197 · **Open issues**: 49 · **Commits**: 798
+- **Releases**: 22 · **Merged PRs**: 147 · **Open PRs**: 41 · **Closed issues**: 197 · **Open issues**: 49 · **Commits**: 799
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 2 | 11 | 0 | 0 | 2 |
-| last60d | 2026-10-10 | 0 | 4 | 14 | 1 | 0 | 3 |
-| 90d | 2026-09-10 | 0 | 4 | 17 | 1 | 1 | 7 |
-| last180d | 2026-06-12 | 0 | 6 | 26 | 1 | 5 | 7 |
-| 360d | 2025-12-14 | 2 | 8 | 29 | 4 | 7 | 17 |
-| last720d | 2024-12-19 | 2 | 12 | 33 | 11 | 17 | 23 |
-
-## Distribution status
-
-Reported by **38** distros on [repology.org](https://repology.org/project/vulture). **13** are ✅ on the latest upstream release, **24** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.16` | ✅ latest |
-| Debian 14 | `2.16` | ✅ latest |
-| Debian 13 | `2.14` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.14` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.7` | ⚠️ outdated |
-| Arch | `2.16` | ✅ latest |
-| Homebrew | `2.16` | ✅ latest |
+| 30d | 2026-11-10 | 0 | 3 | 13 | 0 | 0 | 3 |
+| last60d | 2026-10-11 | 0 | 5 | 16 | 0 | 0 | 4 |
+| 90d | 2026-09-11 | 0 | 5 | 19 | 1 | 1 | 8 |
+| last180d | 2026-06-13 | 0 | 7 | 28 | 1 | 5 | 8 |
+| 360d | 2025-12-15 | 2 | 9 | 31 | 4 | 7 | 18 |
+| last720d | 2024-12-20 | 2 | 13 | 35 | 11 | 17 | 24 |
 
 ## Improve this data
 
@@ -86,4 +72,4 @@ Install metadata for vulture lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:44:59Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:52:47Z._
