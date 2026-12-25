@@ -46,22 +46,36 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,063 · **Forks**: 239 · **Open issues**: 253 · **Contributors**: 47
+- **Stars**: 5,064 · **Forks**: 240 · **Open issues**: 253 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 148 · **Open PRs**: 51 · **Closed issues**: 197 · **Open issues**: 56 · **Commits**: 800
+- **Releases**: 22 · **Merged PRs**: 148 · **Open PRs**: 52 · **Closed issues**: 197 · **Open issues**: 56 · **Commits**: 800
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 4 | 16 | 0 | 7 | 4 |
-| last60d | 2026-10-25 | 0 | 5 | 24 | 0 | 7 | 5 |
-| 90d | 2026-09-25 | 0 | 6 | 29 | 1 | 7 | 6 |
-| last180d | 2026-06-27 | 0 | 8 | 36 | 1 | 12 | 9 |
-| 360d | 2025-12-29 | 2 | 10 | 41 | 4 | 14 | 19 |
-| last720d | 2025-01-03 | 2 | 14 | 45 | 10 | 24 | 25 |
+| 30d | 2026-11-25 | 0 | 4 | 17 | 0 | 7 | 4 |
+| last60d | 2026-10-26 | 0 | 5 | 25 | 0 | 7 | 5 |
+| 90d | 2026-09-26 | 0 | 6 | 30 | 1 | 7 | 6 |
+| last180d | 2026-06-28 | 0 | 8 | 37 | 1 | 12 | 9 |
+| 360d | 2025-12-30 | 2 | 10 | 42 | 4 | 14 | 19 |
+| last720d | 2025-01-04 | 2 | 14 | 46 | 10 | 24 | 25 |
+
+## Distribution status
+
+Reported by **37** distros on [repology.org](https://repology.org/project/vulture). **12** are ✅ on the latest upstream release, **24** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.16` | ✅ latest |
+| Debian 14 | `2.16` | ✅ latest |
+| Debian 13 | `2.14` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.14` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.7` | ⚠️ outdated |
+| Arch | `2.16` | ✅ latest |
+| Homebrew | `2.16` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +86,4 @@ Install metadata for vulture lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:40:14Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:39:38Z._
