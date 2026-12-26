@@ -1,32 +1,14 @@
-- repo: parrot
-  subrepo: parrot/main
+- repo: manjaro_testing
+  subrepo: extra
   srcname: vulture
-  binnames:
-    - vulture
+  binname: vulture
   visiblename: vulture
-  version: "2.14"
-  origversion: 2.14-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-  categories:
-    - devel
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: vulture
-  binnames:
-    - vulture
-  visiblename: vulture
-  version: "2.3"
-  origversion: 2.3-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-    - morph@debian.org
-  categories:
-    - devel
+  version: "2.16"
+  origversion: 2.16-1
+  status: newest
+  summary: Finds dead code in Python projects
+  licenses:
+    - MIT
 - repo: arch
   subrepo: extra
   srcname: vulture
@@ -66,20 +48,6 @@
     - team+python@tracker.debian.org
     - czchen@debian.org
     - morph@debian.org
-  categories:
-    - devel
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: vulture
-  binnames:
-    - vulture
-  visiblename: vulture
-  version: "2.14"
-  origversion: 2.14-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
   categories:
     - devel
 - repo: debian_13
@@ -230,28 +198,6 @@
   summary: Finds dead code in Python projects
   licenses:
     - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: vulture
-  binname: vulture
-  visiblename: vulture
-  version: "2.16"
-  origversion: 2.16-1
-  status: newest
-  summary: Finds dead code in Python projects
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: vulture
-  binname: vulture
-  visiblename: vulture
-  version: "2.16"
-  origversion: 2.16-1
-  status: newest
-  summary: Finds dead code in Python projects
-  licenses:
-    - MIT
 - repo: opensuse_games_tumbleweed
   srcname: vulture
   binnames:
@@ -263,25 +209,7 @@
     - vulture-unnethack
   visiblename: vulture
   version: 2.3.67
-  origversion: 2.3.67-6.165
-  status: outdated
-  summary: Isometric graphical interface for NetHack, Slash'EM and UnNetHack
-  licenses:
-    - NGPL
-  categories:
-    - Amusements/Games/RPG
-- repo: opensuse_games_tumbleweed
-  srcname: vulture
-  binnames:
-    - vulture-debuginfo
-    - vulture-debugsource
-    - vulture-data
-    - vulture-nethack
-    - vulture-slashem
-    - vulture-unnethack
-  visiblename: vulture
-  version: 2.3.67
-  origversion: 2.3.67-6.167
+  origversion: 2.3.67-6.176
   status: outdated
   summary: Isometric graphical interface for NetHack, Slash'EM and UnNetHack
   licenses:
@@ -290,6 +218,49 @@
     - Amusements/Games/RPG
 - repo: pardus_21
   subrepo: main
+  srcname: vulture
+  binnames:
+    - vulture
+  visiblename: vulture
+  version: "2.3"
+  origversion: 2.3-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+    - morph@debian.org
+  categories:
+    - devel
+- repo: parrot
+  subrepo: parrot/main
+  srcname: vulture
+  binnames:
+    - vulture
+  visiblename: vulture
+  version: "2.14"
+  origversion: 2.14-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - devel
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: vulture
+  binnames:
+    - vulture
+  visiblename: vulture
+  version: "2.14"
+  origversion: 2.14-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - devel
+- repo: pureos_byzantium
+  subrepo: byzantium/main
   srcname: vulture
   binnames:
     - vulture
@@ -501,3 +472,14 @@
     - czchen@debian.org
   categories:
     - universe/misc
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: vulture
+  binname: vulture
+  visiblename: vulture
+  version: "2.16"
+  origversion: 2.16-1
+  status: newest
+  summary: Finds dead code in Python projects
+  licenses:
+    - MIT
