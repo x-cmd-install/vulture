@@ -14,11 +14,11 @@ x install vulture
 
 ## Code insight
 
-Total: **4,918** lines of code across **48** files in the top 5 languages.
+Total: **4,956** lines of code across **48** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 4,763 | 60 | 877 | 43 |
+| Python | 4,801 | 60 | 881 | 43 |
 | Toml | 101 | 19 | 23 | 2 |
 | Sh | 25 | 6 | 11 | 1 |
 | Ini | 23 | 2 | 3 | 1 |
@@ -26,13 +26,13 @@ Total: **4,918** lines of code across **48** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3.6 / 10**
+Overall score: **5.3 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 9/27 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.16` (2026-03-25)
-- **Last commit**: 2026-12-30
+- **Latest**: `v2.17` (2026-12-31)
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 5,071 · **Forks**: 244 · **Open issues**: 253 · **Contributors**: 47
+- **Stars**: 5,072 · **Forks**: 244 · **Open issues**: 253 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 151 · **Open PRs**: 56 · **Closed issues**: 197 · **Open issues**: 56 · **Commits**: 803
+- **Releases**: 23 · **Merged PRs**: 152 · **Open PRs**: 57 · **Closed issues**: 197 · **Open issues**: 56 · **Commits**: 806
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 6 | 21 | 0 | 7 | 6 |
-| last60d | 2026-10-31 | 0 | 8 | 30 | 0 | 7 | 7 |
-| 90d | 2026-10-01 | 0 | 9 | 35 | 1 | 7 | 9 |
-| last180d | 2026-07-03 | 0 | 11 | 41 | 1 | 12 | 12 |
-| 360d | 2026-01-04 | 2 | 13 | 47 | 4 | 14 | 22 |
-| last720d | 2025-01-09 | 2 | 17 | 51 | 10 | 23 | 28 |
+| 30d | 2026-12-01 | 1 | 7 | 21 | 0 | 7 | 9 |
+| last60d | 2026-11-01 | 1 | 9 | 31 | 0 | 7 | 10 |
+| 90d | 2026-10-02 | 1 | 10 | 36 | 1 | 7 | 12 |
+| last180d | 2026-07-04 | 1 | 12 | 42 | 1 | 11 | 15 |
+| 360d | 2026-01-05 | 3 | 14 | 48 | 4 | 14 | 25 |
+| last720d | 2025-01-10 | 3 | 18 | 52 | 10 | 23 | 31 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for vulture lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:05:27Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:59:46Z._
