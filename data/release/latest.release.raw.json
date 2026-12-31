@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/jendrikseipp/vulture/releases/301252877",
-  "assets_url": "https://api.github.com/repos/jendrikseipp/vulture/releases/301252877/assets",
-  "upload_url": "https://uploads.github.com/repos/jendrikseipp/vulture/releases/301252877/assets{?name,label}",
-  "html_url": "https://github.com/jendrikseipp/vulture/releases/tag/v2.16",
-  "id": 301252877,
+  "url": "https://api.github.com/repos/jendrikseipp/vulture/releases/504811073",
+  "assets_url": "https://api.github.com/repos/jendrikseipp/vulture/releases/504811073/assets",
+  "upload_url": "https://uploads.github.com/repos/jendrikseipp/vulture/releases/504811073/assets{?name,label}",
+  "html_url": "https://github.com/jendrikseipp/vulture/releases/tag/v2.17",
+  "id": 504811073,
   "author": {
     "login": "jendrikseipp",
     "id": 213955,
@@ -25,20 +25,32 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOBQJv7c4R9MEN",
-  "tag_name": "v2.16",
+  "node_id": "RE_kwDOBQJv7c4eFs5B",
+  "tag_name": "v2.17",
   "target_commitish": "main",
   "name": null,
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-03-25T14:41:06Z",
-  "updated_at": "2026-03-25T14:41:13Z",
-  "published_at": "2026-03-25T14:41:13Z",
+  "created_at": "2026-12-31T02:26:42Z",
+  "updated_at": "2026-12-31T02:27:58Z",
+  "published_at": "2026-12-31T02:27:58Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/jendrikseipp/vulture/tarball/v2.16",
-  "zipball_url": "https://api.github.com/repos/jendrikseipp/vulture/zipball/v2.16",
-  "body": "2.16 (2026-03-25)\n\n* Fix false positives for dead code after while loops (#412, #413, Jendrik Seipp).\n* Use `ty` instead of `pytype` for testing type annotations (Jendrik Seipp).\n"
+  "tarball_url": "https://api.github.com/repos/jendrikseipp/vulture/tarball/v2.17",
+  "zipball_url": "https://api.github.com/repos/jendrikseipp/vulture/zipball/v2.17",
+  "body": "2.17 (2026-12-31)\n\n* Add support for Python 3.15 (Hugo van Kemenade, #416).\n* Drop support for Python 3.9 and 3.10, and with it the `tomli` dependency (Hugo van Kemenade and Pierre-Yves Le Borgne, #416, #454).\n* Make Vulture 11% to 17% faster by walking the syntax tree more efficiently (Pierre-Yves Le Borgne, #482).\n* Honor space-separated codes in `# noqa` comments (e.g., `# noqa: E402 F401`), like flake8 and Ruff (vinilpolepalli, #457).\n* Ignore empty `--exclude` patterns instead of excluding every file (Vincent, #429).\n* Skip directories ending in `.py` when collecting Python files (Don Yin, #442).\n* Report out-of-range `--min-confidence` values as a usage error instead of a traceback (Vincent, #428).\n* Report unreadable files as an error instead of a traceback (QianEric, #451).\n* Declare the license as an SPDX expression (PEP 639) and require setuptools 77 or newer for building (Pierre-Yves Le Borgne, #481).\n* Test the pint whitelist on Python 3.13 and newer again (Pierre-Yves Le Borgne, #459).\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/jendrikseipp/vulture/releases/504811073/reactions",
+    "total_count": 1,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 1,
+    "eyes": 0
+  }
 }
