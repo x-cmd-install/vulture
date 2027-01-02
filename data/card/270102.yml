@@ -1,0 +1,215 @@
+about:
+  description: "Find dead Python code"
+  license: MIT
+  homepage: 
+  head: cf85529
+  archived: false
+  latestVersion: "v2.17"
+  latestRelease: "v2.17"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T06:55:00Z
+timeline:
+  created: 2017-03-06
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-31
+  lastRelease: 2026-12-31
+  lastPrerelease: 
+popularity:
+  star: 5075
+  watcher: 24
+  fork: 248
+  release: 23
+  contributor: 57
+  pullRequest: 248
+  issue: 253
+language:
+  Python: 158788
+  Shell: 874
+totalBytes: 159662
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 1
+    mergedPR: 22
+    openPR: 16
+    closedIssue: 4
+    openIssue: 3
+    commit: 31
+  last60d:
+    since: 2026-11-03
+    release: 1
+    mergedPR: 25
+    openPR: 22
+    closedIssue: 4
+    openIssue: 3
+    commit: 32
+  last90d:
+    since: 2026-10-04
+    release: 1
+    mergedPR: 27
+    openPR: 25
+    closedIssue: 5
+    openIssue: 3
+    commit: 34
+  last180d:
+    since: 2026-07-06
+    release: 1
+    mergedPR: 32
+    openPR: 28
+    closedIssue: 7
+    openIssue: 5
+    commit: 37
+  last360d:
+    since: 2026-01-07
+    release: 3
+    mergedPR: 36
+    openPR: 30
+    closedIssue: 12
+    openIssue: 6
+    commit: 47
+  last720d:
+    since: 2025-01-12
+    release: 3
+    mergedPR: 40
+    openPR: 31
+    closedIssue: 22
+    openIssue: 10
+    commit: 53
+total:
+  release: 23
+  mergedPR: 174
+  openPR: 33
+  closedIssue: 233
+  openIssue: 20
+  commit: 828
+---
+path: /home/runner/.x-repo/github.com/jendrikseipp/vulture
+collectedAt: 2027-01-02T06:55:00Z
+loc:
+  Python:
+    code: 5911
+    comments: 111
+    blanks: 1043
+    files: 44
+  Toml:
+    code: 196
+    comments: 42
+    blanks: 43
+    files: 3
+  Sh:
+    code: 25
+    comments: 6
+    blanks: 11
+    files: 1
+  Ini:
+    code: 19
+    comments: 2
+    blanks: 2
+    files: 1
+  Autoconf:
+    code: 6
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 721
+    blanks: 286
+    files: 5
+  Text:
+    code: 0
+    comments: 18
+    blanks: 4
+    files: 1
+total:
+  code: 6169
+  comments: 900
+  blanks: 1390
+  files: 56
+---
+date: "2026-12-28"
+repo:
+  name: github.com/jendrikseipp/vulture
+  commit: 660429f4a3554b1c949b35f8fc119fbdb4f08b1e
+scorecard:
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
+score: 5.3
+checks:
+  - name: Maintained
+    score: 7
+    reason: 9 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 7
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: Code-Review
+    score: 5
+    reason: Found 14/26 approved changesets -- score normalized to 5
+    details: null
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: Token-Permissions
+    score: 9
+    reason: detected GitHub workflow tokens with excessive permissions
+    details:
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/main.yml:15'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/pre-commit.yml:9'
+      - 'Warn: no topLevel permission defined: .github/workflows/release.yml:1'
+      - 'Info: no jobLevel write permissions found'
+  - name: Pinned-Dependencies
+    score: 5
+    reason: dependency not pinned by hash detected -- score normalized to 5
+    details:
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/main.yml:41'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/main.yml:42'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/main.yml:49'
+      - 'Info:   4 out of   4 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   3 out of   3 third-party GitHubAction dependencies pinned'
+      - 'Info:   0 out of   3 pipCommand dependencies pinned'
+  - name: CII-Best-Practices
+    score: 0
+    reason: no effort to earn an OpenSSF best practices badge detected
+    details: null
+  - name: Security-Policy
+    score: 0
+    reason: security policy file not detected
+    details:
+      - 'Warn: no security policy file detected'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE.txt:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE.txt:0'
+  - name: Branch-Protection
+    score: 0
+    reason: branch protection not enabled on development/release branches
+    details:
+      - 'Warn: branch protection not enabled for branch ''main'''
+  - name: Signed-Releases
+    score: -1
+    reason: no releases found
+    details: null
+  - name: SAST
+    score: 0
+    reason: SAST tool is not run on all commits -- score normalized to 0
+    details:
+      - 'Warn: 0 commits out of 18 are checked with a SAST tool'
+---

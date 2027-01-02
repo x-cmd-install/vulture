@@ -2,99 +2,99 @@ about:
   description: "Find dead Python code"
   license: MIT
   homepage: 
-  head: 0c17036
+  head: cf85529
   archived: false
   latestVersion: "v2.17"
   latestRelease: "v2.17"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:24:05Z
+  collectedAt: 2027-01-02T06:55:00Z
 timeline:
   created: 2017-03-06
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-31
   lastRelease: 2026-12-31
   lastPrerelease: 
 popularity:
-  star: 5073
+  star: 5075
   watcher: 24
-  fork: 243
+  fork: 248
   release: 23
-  contributor: 55
-  pullRequest: 237
+  contributor: 57
+  pullRequest: 248
   issue: 253
 language:
-  Python: 152404
+  Python: 158788
   Shell: 874
-totalBytes: 153278
+totalBytes: 159662
 recent:
   last30d:
-    since: 2026-12-02
-    release: 1
-    mergedPR: 15
-    openPR: 15
-    closedIssue: 2
-    openIssue: 5
-    commit: 23
-  last60d:
-    since: 2026-11-02
-    release: 1
-    mergedPR: 18
-    openPR: 23
-    closedIssue: 2
-    openIssue: 5
-    commit: 24
-  last90d:
-    since: 2026-10-03
+    since: 2026-12-03
     release: 1
     mergedPR: 22
-    openPR: 26
-    closedIssue: 3
-    openIssue: 5
-    commit: 26
-  last180d:
-    since: 2026-07-05
+    openPR: 16
+    closedIssue: 4
+    openIssue: 3
+    commit: 31
+  last60d:
+    since: 2026-11-03
     release: 1
     mergedPR: 25
-    openPR: 30
+    openPR: 22
     closedIssue: 4
-    openIssue: 8
-    commit: 29
-  last360d:
-    since: 2026-01-06
-    release: 3
-    mergedPR: 28
-    openPR: 34
-    closedIssue: 8
-    openIssue: 10
-    commit: 39
-  last720d:
-    since: 2025-01-11
-    release: 3
+    openIssue: 3
+    commit: 32
+  last90d:
+    since: 2026-10-04
+    release: 1
+    mergedPR: 27
+    openPR: 25
+    closedIssue: 5
+    openIssue: 3
+    commit: 34
+  last180d:
+    since: 2026-07-06
+    release: 1
     mergedPR: 32
-    openPR: 37
-    closedIssue: 14
-    openIssue: 18
-    commit: 45
+    openPR: 28
+    closedIssue: 7
+    openIssue: 5
+    commit: 37
+  last360d:
+    since: 2026-01-07
+    release: 3
+    mergedPR: 36
+    openPR: 30
+    closedIssue: 12
+    openIssue: 6
+    commit: 47
+  last720d:
+    since: 2025-01-12
+    release: 3
+    mergedPR: 40
+    openPR: 31
+    closedIssue: 22
+    openIssue: 10
+    commit: 53
 total:
   release: 23
-  mergedPR: 166
-  openPR: 41
-  closedIssue: 205
-  openIssue: 48
-  commit: 820
+  mergedPR: 174
+  openPR: 33
+  closedIssue: 233
+  openIssue: 20
+  commit: 828
 ---
 path: /home/runner/.x-repo/github.com/jendrikseipp/vulture
-collectedAt: 2027-01-01T07:24:06Z
+collectedAt: 2027-01-02T06:55:00Z
 loc:
   Python:
-    code: 5582
-    comments: 95
-    blanks: 1003
+    code: 5911
+    comments: 111
+    blanks: 1043
     files: 44
   Toml:
-    code: 192
-    comments: 39
-    blanks: 42
+    code: 196
+    comments: 42
+    blanks: 43
     files: 3
   Sh:
     code: 25
@@ -113,8 +113,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 704
-    blanks: 283
+    comments: 721
+    blanks: 286
     files: 5
   Text:
     code: 0
@@ -122,9 +122,9 @@ loc:
     blanks: 4
     files: 1
 total:
-  code: 5836
-  comments: 864
-  blanks: 1346
+  code: 6169
+  comments: 900
+  blanks: 1390
   files: 56
 ---
 date: "2026-12-28"
