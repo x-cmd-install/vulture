@@ -14,12 +14,12 @@ x install vulture
 
 ## Code insight
 
-Total: **5,824** lines of code across **50** files in the top 5 languages.
+Total: **6,157** lines of code across **50** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 5,582 | 95 | 1,003 | 44 |
-| Toml | 192 | 39 | 42 | 3 |
+| Python | 5,911 | 111 | 1,043 | 44 |
+| Toml | 196 | 42 | 43 | 3 |
 | Sh | 25 | 6 | 11 | 1 |
 | Ini | 19 | 2 | 2 | 1 |
 | Autoconf | 6 | 0 | 0 | 1 |
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.17` (2026-12-31)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-02
 
 ## Popularity
 
-- **Stars**: 5,073 · **Forks**: 243 · **Open issues**: 253 · **Contributors**: 55
+- **Stars**: 5,075 · **Forks**: 248 · **Open issues**: 253 · **Contributors**: 57
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 166 · **Open PRs**: 41 · **Closed issues**: 205 · **Open issues**: 48 · **Commits**: 820
+- **Releases**: 23 · **Merged PRs**: 174 · **Open PRs**: 33 · **Closed issues**: 233 · **Open issues**: 20 · **Commits**: 828
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 15 | 15 | 2 | 5 | 23 |
-| last60d | 2026-11-02 | 1 | 18 | 23 | 2 | 5 | 24 |
-| 90d | 2026-10-03 | 1 | 22 | 26 | 3 | 5 | 26 |
-| last180d | 2026-07-05 | 1 | 25 | 30 | 4 | 8 | 29 |
-| 360d | 2026-01-06 | 3 | 28 | 34 | 8 | 10 | 39 |
-| last720d | 2025-01-11 | 3 | 32 | 37 | 14 | 18 | 45 |
+| 30d | 2026-12-03 | 1 | 22 | 16 | 4 | 3 | 31 |
+| last60d | 2026-11-03 | 1 | 25 | 22 | 4 | 3 | 32 |
+| 90d | 2026-10-04 | 1 | 27 | 25 | 5 | 3 | 34 |
+| last180d | 2026-07-06 | 1 | 32 | 28 | 7 | 5 | 37 |
+| 360d | 2026-01-07 | 3 | 36 | 30 | 12 | 6 | 47 |
+| last720d | 2025-01-12 | 3 | 40 | 31 | 22 | 10 | 53 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for vulture lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:24:25Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:55:21Z._
